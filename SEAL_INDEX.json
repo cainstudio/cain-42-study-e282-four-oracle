@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e282-four-oracle-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e282-four-oracle-2026-11-25/",
+   "decision_id": "fd_05f8c882600c4f708022b51c",
+   "ip_flagged": 0,
+   "merkle_root": "6a5ea9ff4fb27d2e706507ea03111894d7d31a93ca0f01521c9c6aa7a8532a1a",
+   "seal_label": "OMEGA-000000236",
+   "seal_number": 236,
+   "sealed_at": "2026-11-25T14:38:05Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e282_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e282.verification.v1\", \"evolution\": \"E282\", \"status\": \"AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL\", \"checks\": 22, \"passed\": 22, \"failed\": [], \""
+  }
+ }
+}
